@@ -6,6 +6,8 @@ I work on mathematical modelling and AI-based optimal control of unsteady flow i
 
 **Methods:** Saint-Venant equations, model predictive control, reinforcement learning, digital twins
 
+**Training:** Reinforcement Learning Specialization, University of Alberta ([Coursera, 2026](https://www.coursera.org/verify/specialization/OZU9W1JAGTEU))
+
 ## Research code
 
 | Repository | What it does |
